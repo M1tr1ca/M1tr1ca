@@ -3,10 +3,9 @@
 
 I spend most of my time building multi-agent systems, because apparently one LLM wasn't confusing enough.
 
-Right now that means **MOIRAI**, my own orchestrator. Outside of it, I like digging into how AI actually works: machine learning, search, planning and reasoning.
+Right now I'm building **MOIRAI**, an orchestrator where agents plan, coordinate and check each other's work 🐜. Outside of it, I like digging into how AI actually works: machine learning, search, planning and reasoning.
 
 📫 [mitricadavid26@gmail.com](mailto:mitricadavid26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/david-mitrica-934a0b322/) · [Credly](https://www.credly.com/users/davidmitrica)
-
 <!-- You can add more badges here using the same format -->
 
 

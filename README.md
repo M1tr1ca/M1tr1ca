@@ -1,24 +1,11 @@
 
-# ☀️ About me:
-👋 Greetings, I'm @M1tr1ca!
+### Hi, I'm David
 
-🌟 What Sparks My Interest:
-I'm captivated by the wonders of technology, innovative solutions, and the art of storytelling through code.
+I spend most of my time building multi-agent systems, because apparently one LLM wasn't confusing enough.
 
-🧠 Currently Exploring:
-On a journey to master the intricacies of machine learning.
+Right now that means **MOIRAI**, my own orchestrator. Outside of it, I like digging into how AI actually works: machine learning, search, planning and reasoning.
 
-🤝 Let’s Collaborate:
-I’m excited to team up on open-source projects, creative coding challenges, and anything that fuels our passions!
-
-✉️ How to Connect:
-Feel free to drop me a message at mitricadavid26@gmail.com or find me on [LinkedIn](https://www.linkedin.com/in/david-mitrica-934a0b322/).
-
-🏅 Badges & Certifications:
-Check out my achievements on [Credly](https://www.credly.com/users/davidmitrica).
-
-
-
+📫 [mitricadavid26@gmail.com](mailto:mitricadavid26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/david-mitrica-934a0b322/) · [Credly](https://www.credly.com/users/davidmitrica)
 
 <!-- You can add more badges here using the same format -->
 
